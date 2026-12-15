@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171927"><title>MEGA DONAT</title>
+<link rel="stylesheet" href="/style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<div class="app">
+  <header><div><small>MEGA DONAT SHOP</small><h1>O‘yinlar uchun donat</h1></div><span class="pill">DEMO</span></header>
+  <section class="wallet"><div><small>Demo balans</small><strong id="balance">100 000 UZS</strong></div><button id="add">+50 000</button></section>
+  <h2>Barcha o‘yinlar</h2>
+  <nav id="games">
+    <button class="game active" data-game="PUBG Mobile">PUBG<br><small>Mobile</small></button>
+    <button class="game" data-game="Free Fire">FREE<br><small>FIRE</small></button>
+    <button class="game" data-game="Mobile Legends">MOBILE<br><small>LEGENDS</small></button>
+  </nav>
+  <section class="panel">
+    <h2 id="gameTitle">PUBG Mobile</h2>
+    <label for="player">Player ID</label><input id="player" placeholder="O‘yin ID raqamingiz">
+    <label for="pack">Paket</label><select id="pack"></select>
+    <div class="price"><span>Narxi</span><strong id="price"></strong></div>
+    <button class="buy" id="buy">Buyurtma berish</button>
+    <p class="hint" id="message">Bu sinov versiyasi. Haqiqiy to‘lov amalga oshirilmaydi.</p>
+  </section>
+  <section class="panel"><h2>Buyurtmalar tarixi</h2><div id="orders" class="hint">Hozircha buyurtma yo‘q.</div></section>
+  <footer>MEGA DONAT · Sinov versiyasi</footer>
+</div>
+<script src="/app.js"></script>
+</body></html>
